@@ -1,0 +1,39 @@
+We provide a number of datasets which you are free to use to evaluate Helium. Hopefully, these will inspire you to start creating your own!
+
+Right click links below then choose the "Save link as" option to save the .txt or .helium files to your desktop.
+
+### RL 2016 - UK 2016 Barley Recommended List Pedigree
+
+2016 RL data from the AHDB Barley and Oats Pocketbook. 
+
+[Download the pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/RL_2016_Pedigrees.helium)
+
+[Download the categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/RL_2016_Phenotypes.helium) This includes growth habit, market and RL1 year.
+
+[Download the new format categorical data file. ](https://ics.hutton.ac.uk/resources/helium/downloads/RL_2016_Phenotypes_NEW_FORMAT.helium)
+This includes growth habit, market and RL1 year as well as phenotype types which enables user-defined colour coding in Helium versions 1.16.06.02 and above.
+
+### Maris Otter Pedigree - Barley
+Maris Otter is a commonly used spring type malting barley which is popular with craft brewers. 2015 saw this variety celebrating its 50th birthday. This small pedigree shows the lineage of this special barley variety.
+
+[Download the Maris Otter pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/maris_otter_pedigree.txt)
+### Sample Data
+This is fictitious data made up with names of places in Scotland. It is intended as an example of a medium sized pedigree with over 500 lines. Also included is some basic categorical data. This example dataset is based on a real pedigree so the structure mirrors that routinely seen.
+
+[Download the pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/sample_pedigree.txt)
+
+[Download the example categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/sample_categorical_data.txt)
+
+### PBI Winter Wheat Pedigrees
+This pedigree shows the relationships of the Maris Winter Wheat varieties bred by the Plant Breeding Institute in Cambridge. The categorical data allows the highlighting of Maris named varieties.
+
+[Download the pedigree definition file. ](https://ics.hutton.ac.uk/resources/helium/downloads/Maris_Wheat_Pedigree.helium)
+
+[Download the example categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/Maris_Wheat_Categorical.helium)
+
+### Recent AHDB recommended Winter Wheat Varieties
+This pedigree show the relationships between winter wheat varieties on recent AHDB recommend lists. The categorical data allows highlighting of which years lists they were on, the breeders or agents and the naBim quality rating of each variety.
+
+[Download the pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/WinterWheat_RL_Pedigree.helium) 
+
+[Download the example categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/WinterWheat_RL_Categorical.helium)
