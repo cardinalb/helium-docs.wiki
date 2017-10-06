@@ -1,0 +1,26 @@
+## Pedigree Input Formats
+A pedigree definition file contains a series of parent-child relationships which are used by Helium​ to construct a graph-based pedigree structure. The file should be tab delimited.
+
+### Pedigree 2-Column Format
+    # heliumInput = PEDIGREE
+    LineName  Parent
+    Line 1      Parent 1    
+    Line 1      Parent 2
+    Line 2      Parent 3
+    Line 2      Parent 4
+
+### Pedigree 3-Column Format
+    # heliumInput = PEDIGREE
+    LineName    FemaleParent   MaleParent
+    Line 1       Parent 1        Parent 2
+    Line 2       Parent 3        Parent 4
+## Categorical Data Formats
+In addition to your pedigree definition file it is possible to overlay categorical data onto the pedigree visualization in Helium. An example may include colouring lines based on some morphological character. In order to import data of this type you should format your input file as follows.
+### Phenotype Format
+    #heliumInput = PHENOTYPE
+    LineName    Phenotype1   Phenotype2   Phenotype3
+    Line 1      Large        Small        Long
+    Line 2      Small        Large        Short
+    Line 3      Large        Large        Medium
+
+Both the pedigree definition file and the phenotype file must be in plain-text, tab-delimited format.
