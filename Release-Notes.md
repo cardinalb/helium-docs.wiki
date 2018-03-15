@@ -57,15 +57,15 @@ Minor bug fixes to PDF output.
 
 Node sizing is now relative to the number of outgoing edges from lines in your pedigree. This has the effect that even with a small number of outgoing edges nodes will be more prominently sized relative to others in the pedigree. Before there were counts which triggered sizing which never started until there were ~10 outgoing edges.
 
-Intermediate lines (for which we do not know the crossing) can be identified in pedigree input files using the notation 'IC' then a sequential number eg. 'IC4'. These nodes are then represented as squares instead of circles and are reduced in size. An example of their use may be in a pedigree as follows:
+Intermediate lines (for which we do not know the crossing) can be identified in pedigree input files using the notation 'IC_' then a sequential number eg. 'IC_4'. These nodes are then represented as squares instead of circles and are reduced in size. An example of their use may be in a pedigree as follows:
 
     Line A = (Line B * Line C) * (Line D * Line E)
 
 Our input file requires 'Line A' plus its 2 parents. (Line B * Line C) is now IC1 and (Line D * Line E) is now IC2. Remember input formats are tab delimited.
 
-    IC1       Line B     Line C
-    IC2       Line D     Line E
-    Line A    IC1        IC2
+    IC_1       Line B     Line C
+    IC_2       Line D     Line E
+    Line A    IC_1        IC_2
 
 The 12 generation limit in the 'Local View' panel is now removed. Users can either choose between 1-8 generations or remove the limit entirely to show all data available.
 
