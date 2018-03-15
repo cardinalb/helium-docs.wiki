@@ -1,4 +1,7 @@
-## Current Release August 2017 1.17.08.14
+## Current Release March 2018 1.18.03.15
+**NEW FEATURE:** Added new pedigree format to bring in line with Germinate output formats. The new format is experimental and allows the line, parent and parent type (male or female) to be defined. The parent type is not yet used but will be developed in future releases.
+
+## Previous Release August 2017 1.17.08.14
 The August 2017 release of Helium includes a number of new features and bug fixes to improve stability and functionality.
 
 **NEW FEATURE:** Added feature to be able to turn on and off phenotype and remember the last one that was selected so that when you turn the feature on after selecting a phenotype the nodes will change to include the text. This wasn’t quite working as expected before.
