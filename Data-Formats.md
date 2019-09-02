@@ -14,6 +14,16 @@ A pedigree definition file contains a series of parent-child relationships which
     LineName    FemaleParent   MaleParent
     Line 1       Parent 1        Parent 2
     Line 2       Parent 3        Parent 4
+
+### Pedigree Germinate Format
+    #heliumInput = PEDIGREE
+    LineName    Parent        ParentType
+    Line 1      Parent 1               F
+    Line 1      Parent 2               M
+    Line 2      Parent 3               F
+    Line 2      Parent 4               M
+
+
 ## Categorical Data Formats
 In addition to your pedigree definition file it is possible to overlay categorical data onto the pedigree visualization in Helium. An example may include colouring lines based on some morphological character. In order to import data of this type you should format your input file as follows.
 ### Phenotype Format
