@@ -47,3 +47,5 @@ If you know the data types of your additional data you can include hints so that
     Line 3      Large          Large          1.76
 
 **Both the pedigree definition file and the phenotype file must be in plain-text, tab-delimited format.**
+
+**If you change the file extension for your input data from .txt to .helium double-clicking on the file will open Helium and load the file automatically.**
