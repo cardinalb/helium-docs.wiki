@@ -37,7 +37,7 @@ In addition to your pedigree definition file it is possible to overlay categoric
     Line 2      Small        Large        Short
     Line 3      Large        Large        Medium
 
-If you know the data types of your additional data you can include hints so that Helium can choose an appropriate colour palette. The permitted options are _**phenotype_name=c**_ for categorical data, **phenotype_name=n** for sequential numerical - such as years, and _**phenoytpe_name=q**_ for quantitative data. 
+If you know the data types of your additional data you can include hints so that Helium can choose an appropriate colour palette. The permitted options are _**phenotype_name=c**_ for categorical data, _**phenotype_name=n**_ for sequential numerical - such as years, and _**phenoytpe_name=q**_ for quantitative data. 
 
 ### Phenotype Format with Data Type Hints
     #heliumInput = PHENOTYPE
