@@ -1,6 +1,8 @@
-We provide a number of datasets which you are free to use to evaluate Helium. Hopefully, these will inspire you to start creating your own!
+This page has a number of simple Helium format datasets which you are free to use to evaluate Helium. Hopefully, these will inspire you to start creating your own!
 
-Right click links below then choose the "Save link as" option to save the .txt or .helium files to your desktop.
+Right-click links below then choose the "Save link as" option to save the .helium files to your desktop.
+
+**Don't worry about the .helium files. They are plain .txt files which can be edited in any text editor. We are particularly fond of Notepad++ but any will do. The main advantage to using the .helium extension is your Helium input files will appear with the Helium logo from within your operating system.**
 
 ### RL 2016 - UK 2016 Barley Recommended List Pedigree
 
