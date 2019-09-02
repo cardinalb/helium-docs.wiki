@@ -3,11 +3,11 @@ A pedigree definition file contains a series of parent-child relationships which
 
 ### What to look out for:
 1. The file should be tab-delimited.
-2. The header line shown in bold needs to be there.
+2. The header and column title line need to exist in the file.
 
 ### Pedigree 2-Column Format
     # heliumInput = PEDIGREE
-    **LineName   Parent**
+    LineName   Parent
     Line 1     Parent 1    
     Line 1     Parent 2
     Line 2     Parent 3
@@ -15,13 +15,13 @@ A pedigree definition file contains a series of parent-child relationships which
 
 ### Pedigree 3-Column Format 
     # heliumInput = PEDIGREE
-    **LineName    FemaleParent   MaleParent**
+    LineName    FemaleParent   MaleParent
     Line 1      Parent 1       Parent 2
     Line 2      Parent 3       Parent 4
 
 ### Pedigree Germinate Format **New**
     #heliumInput = PEDIGREE
-    **LineName    Parent        ParentType**
+    LineName    Parent        ParentType
     Line 1      Parent 1      F
     Line 1      Parent 2      M
     Line 2      Parent 3      F
