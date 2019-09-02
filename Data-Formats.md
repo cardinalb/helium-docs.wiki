@@ -19,7 +19,7 @@ A pedigree definition file contains a series of parent-child relationships which
     Line 1      Parent 1       Parent 2
     Line 2      Parent 3       Parent 4
 
-### Pedigree Germinate Format **New**
+### Pedigree Germinate Format (New format)
     #heliumInput = PEDIGREE
     LineName    Parent        ParentType
     Line 1      Parent 1      F
