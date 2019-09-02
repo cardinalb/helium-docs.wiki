@@ -16,7 +16,7 @@ This includes growth habit, market and RL1 year as well as phenotype types which
 ### Maris Otter Pedigree - Barley
 Maris Otter is a commonly used spring type malting barley which is popular with craft brewers. 2015 saw this variety celebrating its 50th birthday. This small pedigree shows the lineage of this special barley variety.
 
-[Download the Maris Otter pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/maris_otter_pedigree.txt)
+[Download the Maris Otter pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/maris_otter_pedigree.helium)
 ### Sample Data
 This is fictitious data made up with names of places in Scotland. It is intended as an example of a medium sized pedigree with over 500 lines. Also included is some basic categorical data. This example dataset is based on a real pedigree so the structure mirrors that routinely seen.
 
