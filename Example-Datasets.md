@@ -20,9 +20,9 @@ Maris Otter is a commonly used spring type malting barley which is popular with 
 ### Sample Data
 This is fictitious data made up with names of places in Scotland. It is intended as an example of a medium sized pedigree with over 500 lines. Also included is some basic categorical data. This example dataset is based on a real pedigree so the structure mirrors that routinely seen.
 
-[Download the pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/sample_pedigree.txt)
+[Download the pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/sample_pedigree.helium)
 
-[Download the example categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/sample_categorical_data.txt)
+[Download the example categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/sample_categorical_data.helium)
 
 ### PBI Winter Wheat Pedigrees
 This pedigree shows the relationships of the Maris Winter Wheat varieties bred by the Plant Breeding Institute in Cambridge. The categorical data allows the highlighting of Maris named varieties.
