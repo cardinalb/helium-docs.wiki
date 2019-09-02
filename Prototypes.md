@@ -2,7 +2,8 @@
 The initial prototype for Helium was written in Perl and used the [GraphViz dot](http://www.graphviz.org) program to generate static pedigree representations. The screenshots below show the first Helium prototypes and show the evolution from static Perl to interactive Java-based tools.
 
 This screenshot shows one of the first prototype GraphViz implementations showing genetic similarity. The reference node is the single node on the 2nd layout layer and the darker the node the more similar it is to this node. What you should see is lines becoming progressively lighter in colour as they move away. One thing that is slightly misleading is that we don’t have all parents here so its just the lineage from the reference line. We did some work looking at node shape and found that while square nodes were probably most useful people really loved the circular nodes!
-![Helium Screenshot](https://github.com/cardinalb/helium-docs/blob/master/images/h1.png)*Early sample pedigree showing genetic similarity to a defined line.*
+![Helium Screenshot](https://github.com/cardinalb/helium-docs/blob/master/images/h1.png)
+*Early sample pedigree showing genetic similarity to a defined line.*
 
 This example was a severely restricted set of lines as a proof of concept but we now need to move on to developing something that worked with upwards of 500 plant lines.
 
