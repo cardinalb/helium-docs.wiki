@@ -1,11 +1,11 @@
 ## Upcoming Release September 2019 1.19.09.XX
-** NEW FEATURE:** Added support for visualizing female and male parents. The three-column input format defaults to first parent female and second male. If this is not desired then the feature can be toggled off from the toolbar.
+**NEW FEATURE:** Added support for visualizing female and male parents. The three-column input format defaults to first parent female and second male. If this is not desired then the feature can be toggled off from the toolbar.
 
-** NEW FEATURE:** Added support for changing the colour of the background for the main visualization. You are now no longer stuck with the default white/grey gradient.
+**NEW FEATURE:** Added support for changing the colour of the background for the main visualization. You are now no longer stuck with the default white/grey gradient.
 
-** NEW FEATURE:** The colour for edges of male, female and unknown parents can be changed under settings.
+**NEW FEATURE:** The colour for edges of male, female and unknown parents can be changed under settings.
 
-** BUG FIX:** There was a problem with larger pedigrees when trying to export to PDF format. The export resulted in an empty PDF file. This was caused by insufficient RAM available to Helium when exporting. In order to try and fix this, you can now choose to export at a lower quality setting in the settings->export menu. By default, this is set at 1 but can be reduced to 0.5 if you are having problems exporting data or 2 if you want very high-quality output.
+**BUG FIX:** There was a problem with larger pedigrees when trying to export to PDF format. The export resulted in an empty PDF file. This was caused by insufficient RAM available to Helium when exporting. In order to try and fix this, you can now choose to export at a lower quality setting in the settings->export menu. By default, this is set at 1 but can be reduced to 0.5 if you are having problems exporting data or 2 if you want very high-quality output.
 
 ## Current Release March 2018 1.18.03.15
 **NEW FEATURE:** Added new pedigree format to bring in line with Germinate output formats. The new format is experimental and allows the line, parent and parent type (male or female) to be defined. The parent type is not yet used but will be developed in future releases.
