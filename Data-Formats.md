@@ -37,4 +37,4 @@ In addition to your pedigree definition file it is possible to overlay categoric
     Line 2      Small        Large        Short
     Line 3      Large        Large        Medium
 
-Both the pedigree definition file and the phenotype file must be in plain-text, tab-delimited format.
+**Both the pedigree definition file and the phenotype file must be in plain-text, tab-delimited format.**
