@@ -6,6 +6,8 @@ Right-click links below then choose the "Save link as" option to save the .heliu
 
 ### Golden Promise 2019
 
+Golden Promise is a spring barley variety that was produced by gamma-ray mutation of the variety Maythorpe. On of the resulting lines had short-straw and that was multiplied and tested before being released as Golden Promise, which went on to dominate spring barley and Scotch Whisky production in the 1970s and early 1980s. A short-strawed sister line was used to produce another popular variety, Midas, which was then used in further crossing to produce several other UK recommended varieties. The Midas short-strawed gene was also found in the variety Dash that was not recommended in the UK but was used to produce the Australian varieties Hindmarsh and La Trobe, which also carry the same gene as do some of their derivatives.
+
 [Download the pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/gp_pedigree.helium)
 
 [Download the categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/gp_phenotypes.helium)
