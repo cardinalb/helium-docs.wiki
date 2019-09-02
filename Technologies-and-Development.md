@@ -9,3 +9,5 @@ The initial Helium prototype system was developed in Perl and used the GraphViz 
 We will be moving towards using the Germinate platform developed at The James Hutton Institute by Paul Shaw and Sebastian Raubach to store our pedigree and underlying genotypic, passport and phenotypic data and allow this data to be imported into Helium.
 
 Helium is a Java-based application and uses the excellent yFiles library from yWorks.
+
+For more information on the current state of the development of the pedigree visualization tool Helium please view the main Helium webpage. We are happy to get feedback on any of our tools. You can contact us at [helium@hutton.ac.uk](mailto:helium@hutton.ac.uk).
