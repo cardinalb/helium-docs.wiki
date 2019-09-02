@@ -4,6 +4,12 @@ Right-click links below then choose the "Save link as" option to save the .heliu
 
 **Don't worry about the .helium files. They are plain .txt files which can be edited in any text editor. We are particularly fond of Notepad++ but any will do. The main advantage to using the .helium extension is your Helium input files will appear with the Helium logo from within your operating system.**
 
+### Golden Promise 2019
+
+[Download the pedigree definition file.](https://ics.hutton.ac.uk/resources/helium/downloads/gp_pedigree.helium)
+
+[Download the categorical data file.](https://ics.hutton.ac.uk/resources/helium/downloads/gp_phenotypes.helium)
+
 ### RL 2016 - UK 2016 Barley Recommended List Pedigree
 
 2016 RL data from the AHDB Barley and Oats Pocketbook. 
